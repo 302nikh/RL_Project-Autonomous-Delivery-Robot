@@ -1,0 +1,37 @@
+# ============================================================
+#  .gitignore  –  Autonomous Delivery Robot
+# ============================================================
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs (generated during training)
+logs/
+
+# Models (trained weights - large binary files)
+models/
+
+# Results (generated output)
+results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter notebooks (if any)
+*.ipynb_checkpoints/
